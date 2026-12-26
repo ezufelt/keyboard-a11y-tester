@@ -13,7 +13,7 @@ Thanks for considering a contribution. This is a small, single-maintainer projec
 - **ES modules only** — the package is `"type": "module"`; use `import`/`export`, not `require`.
 - **No build step** — `scripts/runner.mjs` and friends are plain `.mjs`, executed directly by
   Node. Don't introduce a bundler/transpiler.
-- **Node.js ≥ 20** (see `engines` in `package.json`).
+- **Node.js ≥ 22.12** (see `engines` in `package.json`).
 
 ## Setup
 

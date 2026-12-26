@@ -104,7 +104,7 @@ overflow, the socket falls back to `<tmpdir>/ka11y-<hash>/control.sock`. Both lo
 root is the shared, world-writable `/tmp`.
 
 **No build step**: deliberate (CONTRIBUTING.md: "Don't introduce a bundler/transpiler"). Plain
-`.mjs` ES modules (`"type": "module"`), Node ≥20. `@guidepup/virtual-screen-reader`'s pre-bundled
+`.mjs` ES modules (`"type": "module"`), Node ≥22.12. `@guidepup/virtual-screen-reader`'s pre-bundled
 browser ESM is consumed via runtime regex-extraction rather than a bundler.
 
 ## Testing

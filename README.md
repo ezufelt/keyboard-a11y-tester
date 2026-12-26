@@ -57,7 +57,7 @@ Then drive it directly (see [Run against any URL](#run-against-any-url-no-test-f
 
 ## Requirements & dependencies
 
-Requires **Node.js ≥ 20** and Chromium (via Playwright), plus five small npm dependencies —
+Requires **Node.js ≥ 22.12** and Chromium (via Playwright), plus five small npm dependencies —
 no build step. Run `node scripts/setup-check.mjs` to verify both before your first run.
 
 See [`docs/usage.md`](docs/usage.md#requirements--dependencies) for the full dependency
