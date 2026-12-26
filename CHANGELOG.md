@@ -7,6 +7,9 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+- Minimum supported Node.js version is now 22.12 (was 20). Node 20 is end-of-life.
+
 ## [1.2.0] - 2026-08-24
 
 ### Added

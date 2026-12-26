@@ -29,7 +29,7 @@
     "agent-skill"
   ],
   "engines": {
-    "node": ">=20"
+    "node": ">=22.12.0"
   },
   "bin": {
     "keyboard-a11y-runner": "scripts/runner.mjs"

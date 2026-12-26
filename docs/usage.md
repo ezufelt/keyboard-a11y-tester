@@ -3,7 +3,7 @@
 ## Requirements & dependencies
 
 **Runtime:**
-- **Node.js ≥ 20** (declared in `package.json` `engines`; ES modules — the package is `"type": "module"`)
+- **Node.js ≥ 22.12** (declared in `package.json` `engines`; ES modules — the package is `"type": "module"`)
 - **Chromium** — installed via Playwright (`npx playwright install chromium`), not bundled
 
 **npm dependencies** (installed by `npm install`):

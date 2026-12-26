@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { test, expect } from '@playwright/test';
-import fc from 'fast-check';
+import * as fc from 'fast-check';
 import { severityFor, levelFor, makeFinding, validatePersona, resolveStorageState, parseArgs, pickViewport, controlSockPath, SUN_PATH_MAX } from '../scripts/lib/cli-helpers.mjs';
 import { relLum } from '../scripts/lib/color.mjs';
 
