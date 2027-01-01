@@ -40,7 +40,7 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "@guidepup/virtual-screen-reader": "^0.33.0",
+    "@guidepup/virtual-screen-reader": "^0.37.1",
     "pixelmatch": "^8.0.0",
     "playwright": "^1.66.1",
     "pngjs": "^7.0.0",
